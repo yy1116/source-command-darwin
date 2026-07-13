@@ -1,0 +1,6 @@
+results.tsv
+test-prompts.json
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
